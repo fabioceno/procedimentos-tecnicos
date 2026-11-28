@@ -25,6 +25,8 @@
         - 📄 [Policy - Forçar update pelo Pwsh](./Entra-ID/Governança/POLICY%20-%20Forçar%20Update%20pelo%20PWSH.pdf)
         - 📄 [TAG - Herdando para RG](./Entra-ID/Governança/TAG%20-%20Herdando%20para%20resource%20groups.pdf)
 
+        - 📄 [POLICY - Aplicando uma policy no Tenant Root Group](./Entra-ID/Governança/POLICY%20-%20Aplicando%20uma%20policy%20no%20Tenant%20Root%20Group.md)
+
     * 📁 Groups - Grupos
         - 📄 [Migração - Associação estatica para Associação Dinamica](./Entra-ID/Groups%20-%20Grupos/Migração%20-%20Associação%20Estática%20(Assigned)%20para%20Associação%20Dinâmica%20(Dynamic%20User).md)
 
