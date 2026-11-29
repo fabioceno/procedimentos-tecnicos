@@ -73,18 +73,22 @@
 ```
 📁 TASK-2026-0211-001
 └── 📁 img
-    ├── 📄 01.png
-    ├── 📄 02.png
-    ├── 📄 03.png
-    ├── 📄 04.png
-    ├── 📄 05.png
-    ├── 📄 06.png
-    └── 📄 07.png
+    ├── 📄 [01.png](./img/01.png)
+    ├── 📄 [02.png](./img/02.png)
+    ├── 📄 [03.png](./img/03.png)
+    ├── 📄 [04.png](./img/04.png)
+    ├── 📄 [05.png](./img/05.png)
+    ├── 📄 [06.png](./img/06.png)
+    └── 📄 [07.png](./img/07.png)
 ```
     
 # 6.🏁 Encerramento
 
-* **Motivo do encerramento:** Solicitação atendida e validada com sucesso.
+* **Motivo do encerramento:** 
+
+    * Solicitação atendida e validada com sucesso.
+
+    * Não foi gerada nenhuma instabilidade durante o processo de mover a VM entre RG.
 
 * **Próxima ação:** Nenhuma ação pendente.
 

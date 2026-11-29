@@ -8,8 +8,8 @@
 # 📁 Estrutura do Repositório — Task | Azure
 
 * 📁 Azure
-    * 📁
-        - 📄[]()
+    * 📁 TASK-2026-2811-001
+        - 📄[Resource Group - Mover recursos entre RGs](./Azure/TASK-2026-2811-001/Resource%20Group%20-%20Mover%20recursos%20entre%20RGs.md)
 
 # 📁 Estrutura do Repositório — Task | Entra ID
 
