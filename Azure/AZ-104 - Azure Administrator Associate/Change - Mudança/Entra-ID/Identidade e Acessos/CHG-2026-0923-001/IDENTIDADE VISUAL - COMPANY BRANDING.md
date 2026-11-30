@@ -65,10 +65,10 @@ Personalizar a experiência de autenticação dos usuários da organização uti
 
 * Tela de autenticação inicial.
 
-    <img src="./img/01.cb-cenpc.png" width="700">
+    <img src="./IMG/01.cb-cenpc.png" width="700">
 
 * Tela pois autenticação.
 
-    <img src="./img/02.cb-cenpc.png" width="700">
+    <img src="./IMG/02.cb-cenpc.png" width="700">
 
 #
